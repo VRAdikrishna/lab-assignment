@@ -1,0 +1,110 @@
+<!--
+Lab Assignment 2: Portfolio Website Styling
+Name: VR Adikrishna
+File: lab2.html
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VR Adikrishna | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <section id="hero">
+            <h1>Welcome to VR Adikrishna's Portfolio</h1>
+            <p>I am VR Adikrishna, a passionate developer eager to build impactful solutions.</p>
+        </section>
+    </header>
+    <main id="main-content">
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="c:\Users\abval\Desktop\adikrishna.jpg" alt="VR Adikrishna profile photo" class="profile-pic" />
+            <p>I am a web developer skilled in creating modern, accessible, and responsive interfaces. Currently learning advanced frontend and backend technologies.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <ul>
+                <li>Project 1: Personal Blog Website</li>
+                <li>Project 2: Online Calculator App</li>
+                <li>Project 3: Weather Forecast Dashboard</li>
+                <li>Project 4: Portfolio Website</li>
+                <li>Project 5: Task Management Tool</li>
+                <li>Project 6: E-commerce Store Frontend</li>
+                <li>Project 7: Quiz Application</li>
+                <li>Project 8: Expense Tracker</li>
+                <li>Project 9: Chat Messenger App</li>
+                <li>Project 10: File Uploader</li>
+               
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Skill</th>
+                        <th>Proficiency Level</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Advanced</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Intermediate</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Intermediate</td>
+                    </tr>
+                    <tr>
+                        <td>Git</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>Python</td>
+                        <td>Beginner</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form>
+                <label for="name">Name</label><br />
+                <input type="text" id="name" name="name" required placeholder="Enter your name" /><br />
+
+                <label for="email">Email</label><br />
+                <input type="email" id="email" name="email" required placeholder="Enter your email" /><br />
+
+                <label for="message">Message</label><br />
+                <textarea id="message" name="message" required placeholder="Type your message"></textarea><br />
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 VR Adikrishna.</p>
+    </footer>
+    <button id="back-to-top" title="Back to top">↑</button>
+</body>
+</html>
